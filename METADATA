@@ -1,0 +1,21 @@
+name: "cef"
+description:
+    "Chromium Embedded Framework (CEF). A simple framework for "
+     "embedding Chromium-based browsers in other applications."
+
+third_party: {
+  type: PACKAGE  # `type` defaults to `PACKAGE`, so typically this line is omitted
+  identifier {
+    type: "Git"
+    value: "https://bitbucket.org/chromiumembedded/cef"
+    version: "ebf5d6ab43c61ebd6ece0c504e15fe73b8da59d6" # upstream cef does not use tags (instead they use branches)
+    primary_source: true
+  }
+  version: "111.0.5563.148"
+  last_upgrade_date {
+    year: 2023
+    month: 12
+    day: 6
+  }
+  license_type: NOTICE
+}
